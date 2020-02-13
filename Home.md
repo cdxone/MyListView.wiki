@@ -17,7 +17,7 @@ allprojects {
  implementation 'com.github.cdxone:MyListView:1.0.3'
 ```
 
-第三步：让Activity继承BaseListActivity,写上initData方法
+第三步：让Activity继承BaseListActivity,重写addData方法。
 ```
 public class MainActivity extends BaseListActivty {
 

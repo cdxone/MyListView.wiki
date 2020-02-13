@@ -17,5 +17,14 @@ allprojects {
  implementation 'com.github.cdxone:MyListView:1.0.3'
 ```
 
-第三步：
+第三步：让Activity继承BaseListActivity,写上initData方法
+```
+public class MainActivity extends BaseListActivty {
 
+    @Override
+    protected void addData(ArrayList<ItemObject> data) {
+        data.add(new ItemObject("测试",TestActivity.class));
+    }
+}
+
+```

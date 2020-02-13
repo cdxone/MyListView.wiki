@@ -1,1 +1,17 @@
-Welcome to the MyListView wiki!
+MyListView使用说明
+第一步：在项目的build.gradle的allprojects - repositories中增加maven仓库依赖
+allprojects {
+    repositories {
+        google()
+        jcenter()
+        maven{
+            url 'https://jitpack.io'
+        }
+    }
+}
+
+第二步：在app的build.gradle的dependencies中增加依赖，注意必须要使用最新版本
+ implementation 'com.github.cdxone:MyListView:1.0.3'
+
+第三步：
+

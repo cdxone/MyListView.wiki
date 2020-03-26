@@ -1,6 +1,7 @@
 # MyListView使用说明
 
 ## 第一步：在项目的build.gradle的allprojects - repositories中增加maven仓库依赖
+**注意：必须要写在allprojects目录下** 
 ```
 allprojects {
     repositories {

@@ -13,12 +13,12 @@ allprojects {
     }
 }
 ```
-第二步：在app的build.gradle的dependencies中增加依赖，注意必须要使用最新版本
+## 第二步：在app的build.gradle的dependencies中增加依赖，注意必须要使用最新版本
 ```
  implementation 'com.github.cdxone:MyListView:1.0.3'
 ```
 
-第三步：让Activity继承BaseListActivity,重写addData方法。
+## 第三步：让Activity继承BaseListActivity,重写addData方法。
 ```
 public class MainActivity extends BaseListActivty {
 

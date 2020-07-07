@@ -14,6 +14,7 @@ allprojects {
 }
 ```
 ## 第二步：在app的build.gradle的dependencies中增加依赖，注意必须要使用最新版本
+可以去https://jitpack.io/查看一下版本，输入cdxone/MyListView
 ```
  implementation 'com.github.cdxone:MyListView:1.0.4'
 ```
